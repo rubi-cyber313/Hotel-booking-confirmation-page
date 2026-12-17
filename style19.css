@@ -22,28 +22,28 @@
 
  @font-face {
    font-family: "DM Sans";
-   src: url("assets/fonts/dm-sans/DMSans-VariableFont_opsz,wght.ttf");
+   src: url("DMSans-VariableFont_opsz,wght.ttf");
    font-style: normal;
    font-weight: 100 900;
  }
 
  @font-face {
    font-family: "Fraunces";
-   src: url("assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf");
+   src: url("Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf");
    font-style: italic;
    font-weight: 100 900;
  }
 
  @font-face {
    font-family: "Fraunces";
-   src: url("assets/fonts/fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf");
+   src: url("Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf");
    font-style: normal;
    font-weight: 100 900;
  }
 
  @font-face {
    font-family: "DM Mono";
-   src: url("assets/fonts/dm-mono/DMMono-Regular.ttf");
+   src: url("DMMono-Regular.ttf");
    font-style: normal;
    font-weight: 400;
  }
@@ -784,7 +784,7 @@
 
  main>section:last-of-type article:first-of-type h2::before {
    background-color: var(--terracotta500);
-   background-image: url("assets/images/icon-key.svg");
+   background-image: url("icon-key.svg");
  }
 
  main>section:last-of-type article:nth-of-type(2) h2 {
@@ -793,7 +793,7 @@
 
  main>section:last-of-type article:nth-of-type(2) h2::before {
    background-color: var(--blue500);
-   background-image: url("assets/images/icon-wifi.svg");
+   background-image: url("icon-wifi.svg");
  }
 
  main>section:last-of-type article:nth-of-type(3) h2 {
@@ -802,7 +802,7 @@
 
  main>section:last-of-type article:nth-of-type(3) h2::before {
    background-color: var(--rose500);
-   background-image: url("assets/images/icon-breakfast.svg");
+   background-image: url("icon-breakfast.svg");
  }
 
  main>section:last-of-type article>span {
@@ -1084,7 +1084,7 @@
      left: calc(50% + 0.25rem);
      width: 9rem;
      height: 9rem;
-     background: url("assets/images/illustration-sun.svg") center / contain no-repeat;
+     background: url("illustration-sun.svg") center / contain no-repeat;
      opacity: 0;
      pointer-events: none;
      transform: translate(-50%, -50%) scale(0.7);
